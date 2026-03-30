@@ -1,0 +1,1266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pack Digital de Mecatrónica y Robótica</title>
+  <meta name="description" content="Conviértete en creador desde casa con nuestro Pack Digital de Mecatrónica y Robótica. Más de 4827 personas ya lo compraron." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    :root {
+      --bg-dark: #0a0a1a;
+      --bg-dark2: #0d0d2b;
+      --purple-deep: #1a0a3d;
+      --purple-mid: #2d1275;
+      --purple-light: #6b3fa0;
+      --purple-card: #1e0d4a;
+      --purple-card-border: #3d1f8a;
+      --yellow: #f5c518;
+      --yellow-bright: #ffd700;
+      --white: #ffffff;
+      --text-light: #e0d8f8;
+      --star-gold: #fbbf24;
+    }
+
+    html, body {
+      width: 100%;
+      overflow-x: hidden;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--bg-dark2);
+      color: var(--white);
+      min-height: 100vh;
+    }
+
+    /* ==========================================
+       HERO / TOPO SECTION
+    ========================================== */
+    .hero {
+      background: linear-gradient(180deg, #0b0b22 0%, #120830 40%, #1a0a45 80%, #0f0726 100%);
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Top bar - headline banner */
+    .hero-headline-bar {
+      width: 100%;
+      background: #54039d;
+      padding: 14px 20px 12px;
+      text-align: center;
+    }
+
+    .hero-headline-bar h1 {
+      font-size: clamp(15px, 4.5vw, 20px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.35;
+      letter-spacing: 0.3px;
+      max-width: 340px;
+      margin: 0 auto;
+    }
+
+    /* Main card */
+    .hero-card-wrapper {
+      width: 100%;
+      padding: 12px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .hero-card {
+      background: linear-gradient(145deg, #22096e 0%, #1b0858 50%, #250a7a 100%);
+      border: 1.5px solid rgba(120, 70, 220, 0.5);
+      border-radius: 16px;
+      width: 100%;
+      max-width: 380px;
+      padding: 10px 20px 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      box-shadow:
+        0 0 40px rgba(90, 30, 200, 0.35),
+        0 0 80px rgba(60, 10, 160, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-card-pretitle {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-light);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-bottom: 8px;
+      opacity: 0.85;
+    }
+
+    .hero-card-title {
+      font-size: clamp(16px, 5vw, 22px);
+      font-weight: 900;
+      color: var(--white);
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.25;
+      margin-bottom: 10px;
+      letter-spacing: 0.5px;
+    }
+
+    /* Product image */
+    .ebook-container {
+      width: 100%;
+      max-width: 280px;
+      margin: 0 auto 6px;
+      position: relative;
+    }
+
+    .ebook-container img {
+      width: 100%;
+      height: auto;
+      display: block;
+      filter: drop-shadow(0 8px 24px rgba(0,0,0,0.6));
+    }
+
+    /* Social proof */
+    .social-proof {
+      width: 100%;
+      text-align: center;
+      padding: 2px 0 4px;
+    }
+
+    .social-proof-text {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-light);
+      margin-bottom: 8px;
+      opacity: 0.9;
+    }
+
+    .stars {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .star {
+      color: var(--star-gold);
+      font-size: 22px;
+      line-height: 1;
+      filter: drop-shadow(0 0 4px rgba(251, 191, 36, 0.6));
+    }
+
+    /* ==========================================
+       SECTION 2 — QUÉ APRENDERÁS
+    ========================================== */
+    .section-what {
+      background: #0b0b1e;
+      padding: 18px 20px 28px;
+      width: 100%;
+      max-width: 480px;
+      margin: 0 auto;
+    }
+
+    .section-what h2 {
+      font-size: clamp(16px, 5vw, 20px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.3;
+      margin-bottom: 20px;
+      letter-spacing: 0.3px;
+    }
+
+    .section-what p {
+      font-size: 13.5px;
+      font-weight: 400;
+      color: #d8d0f0;
+      line-height: 1.75;
+      text-align: justify;
+      margin-bottom: 28px;
+    }
+
+    .section-what p strong {
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    /* CTA Button */
+    .btn-cta {
+      display: block;
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto;
+      background: #ff0000;
+      color: #ffffff;
+      font-family: 'Montserrat', sans-serif;
+      font-size: clamp(15px, 4.5vw, 18px);
+      font-weight: 900;
+      text-transform: uppercase;
+      text-align: center;
+      text-decoration: none;
+      line-height: 1.25;
+      padding: 18px 24px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      box-shadow:
+        0 6px 20px rgba(255, 0, 0, 0.45),
+        0 2px 6px rgba(0,0,0,0.4);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 10px 28px rgba(220, 0, 10, 0.6),
+        0 4px 10px rgba(0,0,0,0.4);
+    }
+
+    .btn-cta:active {
+      transform: translateY(0);
+    }
+
+    /* ==========================================
+       SECTION 3 — LO QUE LOGRARÁS
+    ========================================== */
+    .section-achieve {
+      background: #f8f8fb;
+      padding: 46px 20px 46px;
+      width: 100%;
+    }
+
+    .section-achieve h2 {
+      font-size: clamp(18px, 5.5vw, 24px);
+      font-weight: 900;
+      color: #3b177d;
+      text-transform: uppercase;
+      text-align: center;
+      line-height: 1.35;
+      margin-bottom: 35px;
+      margin-left: auto;
+      margin-right: auto;
+      max-width: 480px;
+    }
+
+    .achieve-list {
+      max-width: 460px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .achieve-item {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .achieve-icon {
+      flex-shrink: 0;
+      width: 75px;
+      height: 75px;
+    }
+
+    .achieve-icon svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .achieve-content {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .achieve-content h3 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #2b115a;
+      text-transform: uppercase;
+      line-height: 1.25;
+    }
+
+    .achieve-content p {
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #5f5476;
+      line-height: 1.45;
+    }
+
+    /* ==========================================
+       SECTION 4 — CONTENIDO DEL CURSO
+    ========================================== */
+    .section-content {
+      background: #ffffff;
+      padding: 50px 20px 20px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .section-content h2 {
+      font-size: clamp(16px, 5.5vw, 22px);
+      font-weight: 800;
+      color: #3b177d;
+      text-transform: uppercase;
+      line-height: 1.35;
+      margin-bottom: 10px;
+      margin-left: auto;
+      margin-right: auto;
+      letter-spacing: 0.3px;
+    }
+
+    .section-content h3 {
+      font-size: clamp(15px, 5vw, 20px);
+      font-weight: 800;
+      color: #3b177d;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .module-card {
+      background: linear-gradient(145deg, #180942 0%, #0a041f 100%);
+      border-radius: 16px;
+      padding: 24px 20px;
+      margin: 28px auto 0;
+      max-width: 440px;
+      text-align: left;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      border: 1px solid rgba(80, 40, 160, 0.2);
+    }
+
+    .module-item {
+      font-size: 13.5px;
+      color: #e2dcf2;
+      line-height: 1.5;
+      margin-bottom: 12px;
+    }
+
+    .module-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .module-item strong {
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+    }
+
+    /* ==========================================
+       SECTION 5 — PROYECTOS
+    ========================================== */
+    .section-projects {
+      background: #ffffff;
+      padding: 50px 0 60px;
+      width: 100%;
+    }
+
+    .section-projects h2 {
+      font-size: clamp(20px, 6vw, 24px);
+      font-weight: 900;
+      color: #1e0947;
+      text-transform: uppercase;
+      line-height: 1.35;
+      text-align: center;
+      margin-bottom: 35px;
+      padding: 0 20px;
+    }
+
+    .projects-carousel {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      padding: 10px 10px 20px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .project-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      width: 100%;
+    }
+
+    .project-image {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+    }
+
+    @media (min-width: 768px) {
+      .projects-carousel {
+        justify-content: center;
+        flex-wrap: wrap;
+        overflow-x: visible;
+        gap: 20px;
+      }
+      .project-card {
+        flex: 0 0 160px;
+      }
+      .project-image {
+        height: 160px;
+      }
+    }
+
+    /* ==========================================
+       SECTION 6 — BONOS
+    ========================================== */
+    .section-bonus {
+      background: #020014;
+      padding: 50px 20px 60px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .section-bonus h2 {
+      font-size: clamp(17px, 5.5vw, 23px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.45;
+      margin-bottom: 35px;
+      padding: 0 10px;
+    }
+
+    .bonus-card {
+      background: linear-gradient(180deg, #1d0752 0%, #110530 100%);
+      border: 2px solid #5d2fd5;
+      border-radius: 20px;
+      padding: 35px 25px;
+      margin: 0 auto;
+      max-width: 440px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+    }
+
+    .bonus-title {
+      font-size: clamp(12.5px, 4vw, 15px);
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.35;
+      margin-bottom: 24px;
+    }
+
+    .bonus-image-placeholder {
+      width: 160px;
+      height: 200px;
+      margin: 0 auto 24px;
+      background: transparent;
+    }
+
+    .bonus-value {
+      font-size: 15px;
+      font-weight: 800;
+      color: #b580ff;
+      margin-bottom: 18px;
+    }
+
+    .bonus-value s {
+      text-decoration-thickness: 1.5px;
+      text-decoration-color: #b580ff;
+    }
+
+    .bonus-desc {
+      font-size: clamp(9.5px, 3.2vw, 12.5px);
+      font-weight: 500;
+      color: #ffffff;
+      line-height: 1.6;
+    }
+
+    /* ==========================================
+       BONUS SUMMARY LIST
+    ========================================== */
+    .bonus-summary {
+      margin-top: 60px;
+      padding: 0 10px;
+      text-align: center;
+    }
+
+    .summary-title {
+      font-size: clamp(14px, 4.5vw, 20px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.45;
+      margin-bottom: 45px;
+    }
+
+    .summary-title .highlight-purple {
+      color: #a25df9; 
+    }
+
+    .summary-item {
+      margin-bottom: 35px;
+    }
+
+    .summary-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .summary-item-title {
+      font-size: clamp(11.5px, 3.8vw, 14px);
+      font-weight: 800;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.35;
+      margin-bottom: 8px;
+    }
+
+    .summary-item-value {
+      font-size: clamp(10.5px, 3.8vw, 13px);
+      font-weight: 800;
+      color: #b580ff;
+      text-transform: uppercase;
+    }
+
+    .summary-item-value s {
+      text-decoration-thickness: 1.5px;
+      text-decoration-color: #b580ff;
+    }
+
+    /* ==========================================
+       SECTION 7 — OFFER REVEAL
+    ========================================== */
+    .section-offer {
+      padding: 60px 20px 80px;
+      text-align: center;
+      background: #020014;
+    }
+
+    .offer-total {
+      font-size: clamp(24px, 7vw, 32px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      margin-bottom: 40px;
+      letter-spacing: -0.5px;
+    }
+
+    .offer-total s {
+      color: #ff0000;
+      text-decoration-thickness: 3px;
+    }
+
+    .offer-image-placeholder {
+      width: 100%;
+      max-width: 380px;
+      height: 250px;
+      margin: 0 auto 50px;
+      background: transparent;
+    }
+
+    .offer-pre-price {
+      font-size: clamp(20px, 6vw, 26px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      line-height: 1.4;
+      margin-bottom: 30px;
+      letter-spacing: 0.5px;
+    }
+
+    .offer-price-pill {
+      background: #4609b8; 
+      border-radius: 20px;
+      padding: 10px 25px;
+      display: inline-block;
+      margin-bottom: 35px;
+    }
+
+    .offer-price {
+      font-size: clamp(38px, 11vw, 50px);
+      font-weight: 900;
+      color: #ffffff;
+      line-height: 1;
+      letter-spacing: -1.5px;
+    }
+
+    .cta-button {
+      background: #ff0000;
+      color: #ffffff;
+      font-size: clamp(13.5px, 4vw, 16px);
+      font-weight: 900;
+      text-transform: uppercase;
+      padding: 16px 24px;
+      border-radius: 50px;
+      border: none;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-decoration: none;
+      box-shadow: 0 8px 25px rgba(255, 0, 0, 0.4);
+      width: 100%;
+      max-width: 360px;
+      margin: 0 auto;
+      transition: transform 0.2s ease;
+      cursor: pointer;
+    }
+
+    .cta-button:active {
+      transform: scale(0.97);
+    }
+
+    /* ==========================================
+       SECTION 8 — STEPS
+    ========================================== */
+    .section-steps {
+      background: #fdfdfd;
+      padding: 60px 20px 80px;
+      width: 100%;
+    }
+
+    .steps-container {
+      max-width: 400px;
+      margin: 0 auto;
+      position: relative;
+      padding: 0;
+      padding-left: 10px;
+    }
+
+    .steps-line-bg {
+      position: absolute;
+      top: -15px;
+      bottom: -30px;
+      left: 10px;
+      width: 38px;
+      background: #e8e8ed;
+      border-radius: 30px;
+      z-index: 0;
+    }
+
+    .steps-line {
+      position: absolute;
+      top: 0;
+      bottom: -15px;
+      left: 17px;
+      width: 38px;
+      background: #6a369e;
+      border-radius: 30px;
+      z-index: 1;
+    }
+
+    .step-item {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      margin-bottom: 60px;
+    }
+
+    .step-item:first-child {
+      padding-top: 30px;
+    }
+
+    .step-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 30px;
+    }
+
+    .step-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 3px solid #230847;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      margin-left: 12px;
+      margin-right: 25px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+    
+    .step-icon svg {
+      width: 20px;
+      height: 20px;
+      stroke: #230847;
+      fill: none;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .step-text {
+      font-size: clamp(12.5px, 3.8vw, 14.5px);
+      font-weight: 600;
+      color: #2e0854;
+      line-height: 1.5;
+    }
+
+    .step-text strong {
+      font-weight: 800;
+      display: block;
+      margin-top: 2px;
+    }
+
+    /* ==========================================
+       SECTION 9 — PREGUNTAS FRECUENTES
+    ========================================== */
+    .section-faq {
+      background: #020014;
+      padding: 70px 20px 80px;
+      width: 100%;
+    }
+
+    .faq-title {
+      font-size: clamp(20px, 6vw, 26px);
+      font-weight: 900;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .faq-container {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+
+    .faq-item {
+      background: #4609b8; 
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      transition: all 0.3s ease;
+    }
+
+    .faq-item summary {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 22px 25px;
+      cursor: pointer;
+      list-style: none; /* remove default arrow */
+    }
+    
+    .faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-question {
+      font-size: clamp(14px, 4.2vw, 16px);
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.35;
+      padding-right: 15px;
+    }
+
+    .faq-icon {
+      font-size: 24px;
+      font-weight: 300;
+      color: #ffffff;
+      line-height: 1;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-item[open] .faq-icon {
+      transform: rotate(45deg); 
+    }
+
+    .faq-answer {
+      background: #39029a;
+      padding: 0 25px 25px;
+      color: #e0d8f8;
+      font-size: 14px;
+      line-height: 1.6;
+      font-weight: 500;
+      animation: faqFadeIn 0.3s ease;
+    }
+
+    @keyframes faqFadeIn {
+      from { opacity: 0; transform: translateY(-5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ==========================================
+       RESPONSIVE ADJUSTMENTS
+    ========================================== */
+    @media (max-width: 360px) {
+      .hero-headline-bar h1 {
+        font-size: 14px;
+      }
+      .hero-card-title {
+        font-size: 15px;
+      }
+      .ebook-container {
+        max-width: 200px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .hero-headline-bar h1 {
+        max-width: 520px;
+        font-size: 22px;
+      }
+      .hero-card {
+        max-width: 420px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ==========================================
+       HERO / TOPO
+  ========================================== -->
+  <section class="hero" id="hero">
+
+    <!-- Headline banner -->
+    <div class="hero-headline-bar">
+      <h1>
+        Conviértete en creador desde<br>
+        casa con nuestro pack digital<br>
+        de mecatrónica
+      </h1>
+    </div>
+
+    <!-- Main card -->
+    <div class="hero-card-wrapper">
+      <div class="hero-card">
+
+        <p class="hero-card-pretitle">Te presento el:</p>
+        <h2 class="hero-card-title">
+          Pack Digital de<br>
+          Mecatronica y Robótica
+        </h2>
+
+        <!-- Product image -->
+        <div class="ebook-container">
+          <img src="imgtopo1.png" alt="Pack Digital de Mecatrónica y Robótica - Coleção de ebooks" />
+        </div>
+
+        <!-- Social proof -->
+        <div class="social-proof">
+          <p class="social-proof-text">+ de 4827 personas han comprado este ebook</p>
+          <div class="stars">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+          </div>
+        </div>
+
+      </div><!-- /.hero-card -->
+    </div><!-- /.hero-card-wrapper -->
+
+  </section><!-- /.hero -->
+
+  <!-- ==========================================
+       SECTION 2 — QUÉ APRENDERÁS
+  ========================================== -->
+  <section class="section-what" id="que-aprenderas">
+    <h2>¿Qué aprenderas dentro<br>de este pack digital?</h2>
+    <p>
+      <strong>Clases pregrabadas, guías prácticas y proyectos paso a paso.</strong> Accede a un pack completo que te
+      permitirá aprender a tu propio ritmo, con lecciones claras y fáciles de seguir. Desde la primera clase
+      podrás aplicar lo aprendido gracias a proyectos prácticos y guías en PDF listas para usar. La mejor
+      parte: tendrás acceso inmediato a todo el contenido y materiales descargables, para que avances sin
+      esperas y empieces a crear tus propios proyectos de robótica y mecatrónica desde hoy mismo.
+      <strong>Un camino sencillo, práctico y divertido para dominar Arduino, automatización y mucho más.</strong>
+    </p>
+    <a href="#" class="btn-cta" id="cta-principal-1">
+      Acceder ahora por<br>solo $4.97
+    </a>
+  </section>
+
+  <!-- ==========================================
+       SECTION 3 — LO QUE LOGRARÁS
+  ========================================== -->
+  <section class="section-achieve" id="lo-que-lograras">
+    <h2>
+      <span style="white-space: nowrap">ESTO ES LO QUE LOGRARÁS</span><br>
+      <span style="white-space: nowrap">CON ESTE PACK:</span>
+    </h2>
+    
+    <div class="achieve-list">
+      <!-- Item 1 -->
+      <div class="achieve-item">
+        <div class="achieve-icon">
+          <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="50" cy="50" r="42" stroke="#000000" stroke-width="8"/>
+            <polygon points="40,30 40,70 72,50" fill="#000000"/>
+          </svg>
+        </div>
+        <div class="achieve-content">
+          <h3>Robótica con Arduino</h3>
+          <p>Aprende paso a paso a controlar el mundo real mediante Arduino.</p>
+        </div>
+      </div>
+      
+      <!-- Item 2 -->
+      <div class="achieve-item">
+        <div class="achieve-icon">
+          <svg viewBox="0 0 100 100" fill="none" stroke="#000000" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
+            <path d="M50 85 V20" />
+            <path d="M50 20 C40 15 20 15 10 20 V85 C20 80 40 80 50 85" stroke-width="6"/>
+            <path d="M50 20 C60 15 80 15 90 20 V85 C80 80 60 80 50 85" stroke-width="6"/>
+            <line x1="20" y1="35" x2="40" y2="35" />
+            <line x1="20" y1="50" x2="40" y2="50" />
+            <line x1="20" y1="65" x2="40" y2="65" />
+            <line x1="60" y1="35" x2="80" y2="35" />
+            <line x1="60" y1="50" x2="80" y2="50" />
+            <line x1="60" y1="65" x2="80" y2="65" />
+          </svg>
+        </div>
+        <div class="achieve-content">
+          <h3>Automatiza tu entorno</h3>
+          <p>Domótica sencilla y económica, aplicable en casa u oficina.</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="achieve-item">
+        <div class="achieve-icon">
+          <svg viewBox="0 0 100 100" fill="#f8f8fb" stroke="#000000" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" xmlns="http://www.w3.org/2000/svg">
+            <!-- Base -->
+            <path d="M 10 92 h 40" stroke-width="6" fill="none"/>
+            <rect x="22" y="78" width="16" height="14" />
+            
+            <!-- Lower Arm -->
+            <g transform="translate(30, 70) rotate(-45)">
+              <rect x="0" y="-9" width="56" height="18" rx="2" />
+              <line x1="16" y1="0" x2="40" y2="0" stroke-width="3"/>
+            </g>
+            
+            <!-- Upper Arm -->
+            <g transform="translate(70, 30) rotate(45)">
+              <rect x="0" y="-8" width="28" height="16" rx="2" />
+            </g>
+            
+            <!-- Joints -->
+            <circle cx="30" cy="70" r="10" />
+            <circle cx="30" cy="70" r="3" fill="#000" stroke="none"/>
+            
+            <circle cx="70" cy="30" r="9" />
+            <circle cx="70" cy="30" r="3" fill="#000" stroke="none"/>
+            
+            <!-- Gripper -->
+            <path d="M 81 55 L 97 39" stroke-width="5" fill="none"/>
+            <path d="M 81 55 V 76 H 86 V 65" fill="none"/>
+            <path d="M 97 39 V 76 H 92 V 65" fill="none"/>
+          </svg>
+        </div>
+        <div class="achieve-content">
+          <h3>El salto profesional</h3>
+          <p>Aumenta tu potencial y trabajo con MATLAB aplicado a robots.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 4 — CONTENIDO
+  ========================================== -->
+  <section class="section-content" id="contenido-curso">
+    <h2>
+      <span style="white-space: nowrap; color: #1e0947;">¿QUÉ APRENDERÁS</span><br>
+      <span style="white-space: nowrap">LOGRARÁS CON ESTE PACK?</span>
+    </h2>
+    <h3>CONTENIDO DEL CURSO</h3>
+    
+    <div class="module-card">
+      <p class="module-item"><strong>MÓDULO 1:</strong> Introducción a la mecatrónica y tu primer contacto con Arduino.</p>
+      <p class="module-item"><strong>MÓDULO 2:</strong> Instalación de software y configuración inicial paso a paso.</p>
+      <p class="module-item"><strong>MÓDULO 3:</strong> Fundamentos de electrónica aplicada a proyectos reales.</p>
+      <p class="module-item"><strong>MÓDULO 4:</strong> Control de LEDs, sensores y motores con Arduino.</p>
+      <p class="module-item"><strong>MÓDULO 5:</strong> Automatización en casa: crea tus primeros sistemas de domótica.</p>
+      <p class="module-item"><strong>MÓDULO 6:</strong> Proyectos prácticos: alarmas, luces automáticas y ventiladores inteligentes.</p>
+      <p class="module-item"><strong>MÓDULO 7:</strong> Control remoto con Arduino + Bluetooth y aplicaciones móviles.</p>
+      <p class="module-item"><strong>MÓDULO 8:</strong> Introducción a MATLAB aplicado a la robótica.</p>
+      <p class="module-item"><strong>MÓDULO 9:</strong> Simulación de robots en MATLAB.</p>
+      <p class="module-item"><strong>MÓDULO 10:</strong> Integración Arduino + MATLAB para proyectos profesionales.</p>
+      <p class="module-item"><strong>MÓDULO 11:</strong> Planner digital de estudio para organizar tus avances.</p>
+      <p class="module-item"><strong>MÓDULO 12:</strong> Biblioteca de códigos y ejemplos listos para descargar.</p>
+      <p class="module-item"><strong>MÓDULO 13:</strong> Ideas de proyectos caseros para practicar y reforzar.</p>
+      <p class="module-item"><strong>MÓDULO 14:</strong> Tu plan de crecimiento en mecatrónica y robótica para los próximos meses.</p>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 5 — PROYECTOS
+  ========================================== -->
+  <section class="section-projects" id="proyectos">
+    <h2>Algunos de los<br>proyectos...</h2>
+    
+    <div class="projects-carousel">
+      <div class="project-card">
+        <img src="img1.webp" alt="Obstáculos con ultrasonidos" class="project-image" />
+      </div>
+      <div class="project-card">
+        <img src="img2.webp" alt="Ventilación e iluminación automática" class="project-image" />
+      </div>
+      <div class="project-card">
+        <img src="img3.webp" alt="Control con Arduino y Bluetooth" class="project-image" />
+      </div>
+      <div class="project-card">
+        <img src="img4.webp" alt="MATLAB aplicado a robots" class="project-image" />
+      </div>
+      <div class="project-card">
+        <img src="img5.webp" alt="Alarmas con sensor de movimiento" class="project-image" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 6 — BONOS
+  ========================================== -->
+  <section class="section-bonus" id="bonos">
+    <h2>
+      <span style="white-space: nowrap">PERO ESO NO ES TODO...</span><br>
+      <span style="white-space: nowrap">SI COMPRAS HOY RECIBES:</span>
+    </h2>
+
+    <div class="bonus-card">
+      <h3 class="bonus-title">
+        <span style="display: inline-block; white-space: nowrap;">ROBÓTICA EN CASA: CONTROLA EL</span><br>
+        <span style="display: inline-block; white-space: nowrap;">MUNDO REAL</span>
+      </h3>
+      
+      <!-- Placeholder for image -->
+      <div class="bonus-image-placeholder"></div>
+      
+      <p class="bonus-value"><s>VALORADO EN 27 USD$</s></p>
+      
+      <p class="bonus-desc">
+        Convierte tu hogar en un laboratorio de innovación<br>
+        con proyectos prácticos de automatización.<br>
+        ¡Empieza a controlar tu entorno desde hoy!
+      </p>
+    </div>
+
+    <!-- Bonus 2 -->
+    <div class="bonus-card" style="margin-top: 30px;">
+      <h3 class="bonus-title">
+        <span style="display: inline-block; white-space: nowrap;">ROBÓTICA CON MATLAB: EL SALTO</span><br>
+        <span style="display: inline-block; white-space: nowrap;">PROFESIONAL</span>
+      </h3>
+      
+      <!-- Placeholder for image -->
+      <div class="bonus-image-placeholder"></div>
+      
+      <p class="bonus-value"><s>VALORADO EN 11 USD$</s></p>
+      
+      <p class="bonus-desc">
+        Da un paso más en tu formación y aprende a<br>
+        simular y programar robots con herramientas de<br>
+        nivel profesional. ¡Tu ventaja frente a los demás!
+      </p>
+    </div>
+
+    <!-- Bonus 3 -->
+    <div class="bonus-card" style="margin-top: 30px;">
+      <h3 class="bonus-title">
+        <span style="display: inline-block; white-space: nowrap;">GUÍAS Y <span style="text-transform: none;">PDFs</span> GRATIS (MATERIAL DE</span><br>
+        <span style="display: inline-block; white-space: nowrap;">APOYO)</span>
+      </h3>
+      
+      <!-- Placeholder for image -->
+      <div class="bonus-image-placeholder"></div>
+      
+      <p class="bonus-value"><s>VALORADO EN 19 USD$</s></p>
+      
+      <p class="bonus-desc">
+        Accede a recursos extra que harán tu aprendizaje<br>
+        más fácil y rápido: apuntes, manuales y listas<br>
+        prácticas listas para descargar.
+      </p>
+    </div>
+
+    <!-- ==========================================
+         BONUS SUMMARY
+    ========================================== -->
+    <div class="bonus-summary">
+      <h2 class="summary-title">
+        <span style="display: inline-block; white-space: nowrap;">TODO ESTO QUE TE ESTAMOS</span><br>
+        <span style="display: inline-block; white-space: nowrap;">OFRECIENDO <span class="highlight-purple">TIENE UN COSTO DE:</span></span>
+      </h2>
+      
+      <div class="summary-item">
+        <p class="summary-item-title">
+          <span style="display: inline-block; white-space: nowrap;">ROBÓTICA EN CASA: CONTROLA EL</span><br>
+          <span style="display: inline-block; white-space: nowrap;">MUNDO REAL</span>
+        </p>
+        <p class="summary-item-value"><s>VALORADO EN 27 USD$</s></p>
+      </div>
+
+      <div class="summary-item">
+        <p class="summary-item-title">
+          <span style="display: inline-block; white-space: nowrap;">ROBÓTICA CON MATLAB: EL SALTO</span><br>
+          <span style="display: inline-block; white-space: nowrap;">PROFESIONAL</span>
+        </p>
+        <p class="summary-item-value"><s>VALORADO EN 11 USD$</s></p>
+      </div>
+
+      <div class="summary-item">
+        <p class="summary-item-title">
+          <span style="display: inline-block; white-space: nowrap;">GUÍAS Y <span style="text-transform: none;">PDFs</span> GRATIS (MATERIAL DE</span><br>
+          <span style="display: inline-block; white-space: nowrap;">APOYO)</span>
+        </p>
+        <p class="summary-item-value"><s>VALORADO EN 19 USD$</s></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 7 — OFFER REVEAL
+  ========================================== -->
+  <section class="section-offer" id="oferta">
+    <div class="offer-total">
+      TOTAL: <s><span style="color: #ff0000;">57 USD</span></s>
+    </div>
+
+    <!-- Placeholder for wide offer image -->
+    <div class="offer-image-placeholder"></div>
+
+    <h2 class="offer-pre-price">
+      PERO SOLO POR<br>HOY PUEDES<br>ACCEDER POR:
+    </h2>
+
+    <div class="offer-price-pill">
+      <span class="offer-price">4.97 USD</span>
+    </div>
+    
+    <div>
+      <a href="#checkout" class="cta-button">QUIERO MI ACCESO AHORA</a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 8 — STEPS
+  ========================================== -->
+  <section class="section-steps" id="pasos">
+    <div class="steps-container">
+      <div class="steps-line-bg"></div>
+      <div class="steps-line"></div>
+      
+      <!-- Step 1 -->
+      <div class="step-item">
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="9" />
+            <circle cx="12" cy="12" r="4" stroke-dasharray="2 2" />
+            <path d="M11 11l6 6M17 17l-1 2M17 17l-3 -1" />
+          </svg>
+        </div>
+        <div class="step-text">
+          Solo toca sobre el botón<br>
+          <strong>¡COMPRA AHORA!</strong>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="step-item">
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24">
+            <rect x="7" y="4" width="10" height="16" rx="1.5" />
+            <line x1="10" y1="8" x2="14" y2="8" />
+            <line x1="10" y1="12" x2="14" y2="12" />
+            <line x1="10" y1="16" x2="12" y2="16" />
+          </svg>
+        </div>
+        <div class="step-text">
+          Llena tus datos y selecciona el<br>
+          <strong>método de pago</strong>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="step-item">
+        <div class="step-icon">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="6" width="18" height="12" rx="2" />
+            <path d="M3 6l9 7l9 -7" />
+          </svg>
+        </div>
+        <div class="step-text">
+          Recibe acceso en menos de 5<br>
+          <strong>minutos a tu correo</strong>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 9 — FAQ
+  ========================================== -->
+  <section class="section-faq" id="faq">
+    <h2 class="faq-title">PREGUNTAS FRECUENTES</h2>
+    
+    <div class="faq-container">
+      <details class="faq-item">
+        <summary>
+          <span class="faq-question">Una vez realice el pago, ¿a dónde me llega el curso?</span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          Recibirás un correo electrónico inmediatamente con tus credenciales y el enlace de acceso a nuestra plataforma privada, donde podrás ver todo el material a tu propio ritmo.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="faq-question">¿El curso incluye proyectos prácticos?</span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          ¡Totalmente! El enfoque es 100% práctico. Aprenderás construyendo múltiples proyectos reales paso a paso, desde un robot seguidor de línea y brazo robótico, hasta automatizaciones.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="faq-question">¿Necesito comprar equipos costosos para hacerlo?</span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          No necesitas comprar nada extra al inicio. Te enseñaremos a usar simuladores virtuales poderosos y gratuitos que te permiten diseñar, programar y probar todos los proyectos sin hardware físico.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="faq-question">¿Debo pagar en dólares?</span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          No. Aunque el precio de referencia está en dólares, al momento de hacer el pago la plataforma detectará automáticamente tu país y transformará el monto a tu moneda local, habilitando también métodos de pago de tu región.
+        </div>
+      </details>
+
+      <details class="faq-item">
+        <summary>
+          <span class="faq-question">¿Cuánto tiempo dura el acceso al material?</span>
+          <span class="faq-icon">+</span>
+        </summary>
+        <div class="faq-answer">
+          ¡El acceso es de por vida! Tendrás a tu disposición el programa completo, todas sus actualizaciones futuras y los materiales de bono disponibles para siempre, realizando un único pago sin mensualidades.
+        </div>
+      </details>
+    </div>
+  </section>
+
+</body>
+</html>
